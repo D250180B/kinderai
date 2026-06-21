@@ -143,3 +143,7 @@ Build Windows executable:
 pyinstaller --onefile --windowed --name "KinderSort" main.py
 # Output: dist/KinderSort.exe
 ```
+
+
+## Setup Instructions
+Run `pip install -r requirements.txt` to install offline dependencies.
