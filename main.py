@@ -382,3 +382,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# GUI optimized to prevent freezing during DeepFace matrix calculations
