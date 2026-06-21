@@ -145,3 +145,4 @@ class PhotoSorter:
             counts["total"], counts["matched"], counts["unmatched"], counts["skipped"],
         )
         return counts
+# Optimized for CPU-only execution without NVIDIA CUDA
