@@ -1,0 +1,23 @@
+2026-06-20 18:20:04 [WARNING] No reference images found in C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Known
+2026-06-20 19:27:43 [INFO] Validated reference for Target_Student
+2026-06-20 19:27:43 [INFO] Loaded 1 student reference(s)
+2026-06-20 19:27:43 [INFO] Starting DeepFace matrix sort — 2 images found
+2026-06-20 19:28:10 [ERROR] DeepFace processing failed for photo_1_match.jpg: An exception occurred while loading the pre-trained weights from C:\Users\Hong Yik\.deepface\weights\vgg_face_weights.h5.This might have happened due to an interruption during the download.You may want to delete it and allow DeepFace to download it again during the next run.If the issue persists, consider downloading the file directly from the source and copying it to the target folder.
+2026-06-20 19:28:10 [DEBUG] Copied photo_1_match.jpg → C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Output\_unmatched\Test_Events__photo_1_match.jpg
+2026-06-20 19:28:15 [ERROR] DeepFace processing failed for photo_2_different.jpg: An exception occurred while loading the pre-trained weights from C:\Users\Hong Yik\.deepface\weights\vgg_face_weights.h5.This might have happened due to an interruption during the download.You may want to delete it and allow DeepFace to download it again during the next run.If the issue persists, consider downloading the file directly from the source and copying it to the target folder.
+2026-06-20 19:28:15 [DEBUG] Copied photo_2_different.jpg → C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Output\_unmatched\Test_Events__photo_2_different.jpg
+2026-06-20 19:28:15 [INFO] Sort complete — total=2 matched=0 unmatched=2 skipped=0
+2026-06-20 19:31:48 [INFO] Validated reference for Target_Student
+2026-06-20 19:31:48 [INFO] Loaded 1 student reference(s)
+2026-06-20 19:31:48 [INFO] Starting DeepFace matrix sort — 5 images found
+2026-06-20 19:31:52 [DEBUG] Copied Classroom_Activity_Match.jpg → C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Output\Target_Student\Test_Events__Classroom_Activity_Match.jpg
+2026-06-20 19:31:52 [INFO] Matched Classroom_Activity_Match.jpg → Target_Student
+2026-06-20 19:31:54 [DEBUG] Copied Group_Photo_Match.jpg → C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Output\Target_Student\Test_Events__Group_Photo_Match.jpg
+2026-06-20 19:31:54 [INFO] Matched Group_Photo_Match.jpg → Target_Student
+2026-06-20 19:31:55 [INFO] No match: photo_1_match.jpg → _unmatched
+2026-06-20 19:31:55 [DEBUG] Copied photo_1_match.jpg → C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Output\_unmatched\Test_Events__photo_1_match_2.jpg
+2026-06-20 19:31:56 [INFO] No match: photo_2_different.jpg → _unmatched
+2026-06-20 19:31:56 [DEBUG] Copied photo_2_different.jpg → C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Output\_unmatched\Test_Events__photo_2_different_2.jpg
+2026-06-20 19:31:57 [INFO] No match: Playground_Unmatch.jpg → _unmatched
+2026-06-20 19:31:57 [DEBUG] Copied Playground_Unmatch.jpg → C:\Users\Hong Yik\Documents\gtigit\KinderSort\Test_Output\_unmatched\Test_Events__Playground_Unmatch.jpg
+2026-06-20 19:31:57 [INFO] Sort complete — total=5 matched=2 unmatched=3 skipped=0
